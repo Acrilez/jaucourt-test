@@ -1,3 +1,3 @@
 # Webhook verification pilot
 
-Revision A. See the [README](README.md).
+Revision B. See the [README](README.md).
